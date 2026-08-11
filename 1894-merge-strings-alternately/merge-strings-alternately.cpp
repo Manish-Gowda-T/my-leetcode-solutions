@@ -2,6 +2,7 @@ class Solution {
 public:
     string mergeAlternately(string word1, string word2) {
         string str;
+        str.reserve(word1.size() + word2.size());
         int p1 = 0;
         int p2 = 0;
         while (p1 < word1.size() && p2 < word2.size()) {
